@@ -264,6 +264,15 @@ How these were used:
 - The bathroom downlights carry the fitting and its current setting (5.5 W, 2700 K) in their notes. Aurora's datasheet gives 455 to 760 lm, a 60 degree beam, CRI 90, and 2700, 3000, 4000 or 5700 K.
 - The model has five bathroom downlights, not six. Not changed until their positions are known (see below).
 
+Later the same day:
+
+> there are 6 lights evenly spaced idk the measurements
+>
+> the mirror and cabinet lighting are 2700
+
+- The bathroom now has six downlights in two rows of three, evenly spaced: rows 452 in from the long walls (905 apart), columns 687 in from the end walls (1373 apart), so each light is half a spacing from the wall. Two rows of three is assumed from the photos.
+- Mirror light bar and under-cabinet strip: 2700 K, the same as the downlights' current setting.
+
 ## Still to measure
 
 Defaults, plan-scaled figures or photo estimates are in use for all of these.
@@ -295,4 +304,4 @@ Defaults, plan-scaled figures or photo estimates are in use for all of these.
 - Bedroom 2: light switch position (for the airer winch), and the airer's raised and lowered heights.
 - Bedroom 2 ceiling joists: they run along the room (confirmed); their positions are estimated. Find the two nearest the lounge wall, about 316 and 682 out from it (tap test, or a strong magnet slid across the ceiling to find the lath nail lines), and confirm with a pilot hole before fixing the pulleys.
 - Lounge: the record cabinet's real width (700 assumed so the turntable and amplifier fit side by side) and the turntable's colour.
-- Bathroom downlights: where all six are (distance from two walls is enough; the model has five, placed from photos). Also the colour temperature of the mirror light bar and the under-cabinet strip.
+- Bathroom downlights: drawn evenly spaced in two rows of three. Worth a check that it is two rows of three, not one row of six.
