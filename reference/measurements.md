@@ -246,6 +246,24 @@ How it was used:
 - Kitchen: the same worktop added as candidates that replace the grey stone-effect tops: west run 1510 and south run 1700, each from a 1.86 m length, full 635 depth, the south one notched round the step in the wall at the corner. Untick "Show candidate pieces" to see the current tops. The existing sink, tap and hob stay.
 - Parts and labour estimate: `products/ikea-saljan-worktop-oak.json`. The UK price of the 1.86 m length couldn't be confirmed (the 2.46 m is £65).
 
+## 2026-12-01: bathroom downlights and wall paint
+
+As given:
+
+> Aurora Lighting AU-R61W/CWS: the R6 fixed, dimmable, fire-rated LED downlight in white. They're IP65, with switchable 3.5W/5.5W power and colour temperature, and use the FastRFix fitting.
+>
+> these are the lights in the bathroom, six of them plus the mirror and under cabinet lights
+
+> i should have added the walls have been painted in silent white
+>
+> currently they are on 5.5w and 2700, the room does feel a bit "yellow", the whites of the floor tiles look an off white
+
+How these were used:
+
+- Bathroom walls are now Silent White, Little Greene (taken as No. 329, #f5f3e2, LRV about 89, a yellow-based white; there are also Pale, Mid and Deep versions). The paint swatches are taken out. The part wall and cupboard walls follow the room, so they changed too.
+- The bathroom downlights carry the fitting and its current setting (5.5 W, 2700 K) in their notes. Aurora's datasheet gives 455 to 760 lm, a 60 degree beam, CRI 90, and 2700, 3000, 4000 or 5700 K.
+- The model has five bathroom downlights, not six. Not changed until their positions are known (see below).
+
 ## Still to measure
 
 Defaults, plan-scaled figures or photo estimates are in use for all of these.
@@ -277,3 +295,4 @@ Defaults, plan-scaled figures or photo estimates are in use for all of these.
 - Bedroom 2: light switch position (for the airer winch), and the airer's raised and lowered heights.
 - Bedroom 2 ceiling joists: they run along the room (confirmed); their positions are estimated. Find the two nearest the lounge wall, about 316 and 682 out from it (tap test, or a strong magnet slid across the ceiling to find the lath nail lines), and confirm with a pilot hole before fixing the pulleys.
 - Lounge: the record cabinet's real width (700 assumed so the turntable and amplifier fit side by side) and the turntable's colour.
+- Bathroom downlights: where all six are (distance from two walls is enough; the model has five, placed from photos). Also the colour temperature of the mirror light bar and the under-cabinet strip.
